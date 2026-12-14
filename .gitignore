@@ -1,0 +1,38 @@
+node_modules/
+dev.js
+dev.ts
+.env
+note.txt
+.DS_Store
+ecosystem.config.js
+deploy.sh
+logs/
+
+.cspell
+.vscode/
+.idea/
+.claude/
+.mcp.json
+CLAUDE.md
+
+packages/server/public/style.comp.css
+packages/server/public/style.comp.css.map
+packages/server/public/style.css
+packages/server/public/style.css.map
+packages/server/public/dark-style.css
+
+# production
+/build
+build/
+/dist
+dist/
+packages/server/public/scripts/
+packages/server/public/tinymce/
+
+# test coverage
+coverage/
+.nyc_output/
+
+# Playwright
+/test-results/
+/playwright-report/

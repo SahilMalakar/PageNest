@@ -1,0 +1,153 @@
+// .message-box {
+//   border-radius: 5px;
+//   padding: 1rem 2rem;
+//   font-size: $default-font-size;
+//   text-align: left;
+//   color: #fff;
+//   display: none;
+//   transition: animation 1s;
+//   animation: fadein 1s;
+//
+//   &--redirect-to-login {
+//     margin: 5rem 0 -4rem 0;
+//     font-size: 1.7rem;
+//     padding: 1.8rem 2rem;
+//   }
+//
+//   &--normall {
+//     background-color: #5f6063;
+//     margin-bottom: 1rem;
+//     display: block;
+//   }
+//
+//   &--animated {
+//     animation: fadein 1s;
+//   }
+//
+//   &--error {
+//     background-color: $color-red;
+//     display: flex;
+//     align-items: center;
+//   }
+//
+//   &--success {
+//     background-color: $color-green;
+//     display: flex;
+//     align-items: center;
+//   }
+//
+//   &__dismiss {
+//     font-size: 1.6rem;
+//     margin-left: auto;
+//     background: none;
+//     border: none;
+//     color: #fff;
+//     cursor: pointer;
+//
+//     &:hover,
+//     &:focus {
+//       outline: none;
+//       color: #cecece;
+//     }
+//   }
+// }
+
+.alert-snackbar {
+  position: fixed;
+  bottom: 4rem;
+  z-index: 3001;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 1.6rem;
+  font-weight: 500;
+  padding: 1.5rem 2rem;
+  border-radius: 0.8rem;
+  box-shadow: 0 0.5rem 0.8rem rgba(0, 0, 0, 0.2);
+  align-items: center;
+  justify-content: space-between;
+  background: #333946;
+  color: #fff;
+
+  @media only screen and (max-width: 500px) {
+    width: 90%;
+  }
+
+  &--error {
+    background-color: $color-red;
+    color: #fff;
+  }
+
+  &--success {
+    background-color: $color-green;
+    color: #fff;
+  }
+
+  p {
+    margin: 0;
+  }
+
+  button {
+    background: none;
+    border: none;
+    color: inherit;
+    font-weight: bold;
+    margin-left: 1.5rem;
+    font-size: 120%;
+    cursor: pointer;
+
+    &:hover {
+      color: #ecf0f3;
+    }
+  }
+
+  &--open {
+    display: flex;
+    animation: stack-message-open 0.2s;
+  }
+
+  &--close {
+    display: none;
+    animation: stack-message-close 0.4s;
+  }
+}
+
+.alert {
+  border-radius: 5px;
+  padding: 1rem 2rem;
+  font-size: 1.6rem;
+  color: #fff;
+  display: none;
+
+  &--error {
+    background-color: $color-red;
+    display: flex;
+    align-items: center;
+  }
+
+  &--success {
+    background-color: $color-green;
+    display: flex;
+    align-items: center;
+  }
+
+  &--normal {
+    background-color: #5f6063;
+    display: flex;
+    align-items: center;
+  }
+
+  &__dismiss {
+    font-size: 1.6rem;
+    margin-left: auto;
+    background: none;
+    border: none;
+    color: #fff;
+    cursor: pointer;
+
+    &:hover,
+    &:focus {
+      outline: none;
+      color: #cecece;
+    }
+  }
+}
